@@ -2,6 +2,10 @@
 
 We're using this wiki as a bit bucket of sorts. Not a dumping ground, exactly, but it's where ideas go which we don't want to forget about entirely, but which aren't really on the radar at the moment.
 
+## Ecosystem
+
+* Do a series of short screencasts about command groups and/or use cases. Smaller segments can roll up into longer topics.
+
 ## Enhancements
 
 * Use tokei, if present, to diff count all the different kinds of lines changed between two versions on merge in 'catalyst work merge'.
