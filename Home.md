@@ -1,5 +1,12 @@
-Welcome to the liq-cli wiki!
+# liq-cli Bit Bucket of Ideas
 
 We're using this wiki as a bit bucket of sorts. Not a dumping ground, exactly, but it's where ideas go which we don't want to forget about entirely, but which aren't really on the radar at the moment.
 
+## Enhancements
+
 * [Track project line count history](Track-project-line-count-history)
+
+## Optimizations
+
+* We can replace many sub-shells with... grouped commands? like: `{ command1; command2; }`
+* Look into [suggested tweak](https://unix.stackexchange.com/questions/284268/what-is-the-overhead-of-using-subshells) to '[pass variables by reference](http://fvue.nl/wiki/Bash:_Passing_variables_by_reference)'.
