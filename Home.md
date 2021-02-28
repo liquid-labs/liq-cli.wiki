@@ -4,7 +4,7 @@ We're using this wiki as a bit bucket of sorts. Not a dumping ground, exactly, b
 
 ## Enhancements
 
-* [Track project line count history](Track-project-line-count-history)
+* Use tokei, if present, to diff count all the different kinds of lines changed between two versions on merge in 'catalyst work merge'.
 
 ## Optimizations
 
