@@ -1,1 +1,0 @@
-use tokei, if present, to diff count all the different _kinds_ of lines changed between two versions on merge in 'catalyst work merge'
